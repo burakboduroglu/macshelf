@@ -1,20 +1,28 @@
-<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="128" y1="96" x2="896" y2="928" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#5FD3C9"/><stop offset="0.55" stop-color="#2AA39C"/><stop offset="1" stop-color="#137A79"/>
-    </linearGradient>
-    <linearGradient id="sheet" x1="300" y1="300" x2="660" y2="800" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2F1EF"/>
-    </linearGradient>
-  </defs>
-  <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#bg)"/>
-  <rect x="352" y="228" width="400" height="492" rx="58" fill="#FFFFFF" opacity="0.28"/>
-  <rect x="308" y="266" width="400" height="492" rx="58" fill="#FFFFFF" opacity="0.5"/>
-  <rect x="264" y="304" width="400" height="492" rx="58" fill="url(#sheet)"/>
-  <rect x="324" y="492" width="280" height="34" rx="17" fill="#9FD9D4"/>
-  <rect x="324" y="566" width="212" height="34" rx="17" fill="#BFE6E2"/>
-  <rect x="324" y="640" width="248" height="34" rx="17" fill="#D6EFEC"/>
-  <path d="M372 286h26c11 0 20-9 21-19a45 45 0 0 1 90 0c1 10 10 19 21 19h26c25 0 45 20 45 45v16c0 25-20 45-45 45H372c-25 0-45-20-45-45v-16c0-25 20-45 45-45Z" fill="#0F5F60"/>
-  <circle cx="464" cy="270" r="25" fill="#0F5F60"/>
-  <circle cx="464" cy="270" r="10" fill="#7FE3D8"/>
+<!--
+  MacShelf mark: three sheets on a shelf, the top one in the light tint. Two
+  inks on a near-black plate — the family language set by Skadi on 2026-09-08.
+  Geometry traced from the chosen Higgsfield concept
+  (studio/output/logo-family/macshelf-v4.png).
+
+  Construction, so it can be edited without guessing: one 2:1 rhombus repeated
+  three times, each 139 units below the last. Each sheet is drawn as a full
+  rhombus and the one above is stamped over it, once in plate at 1.1375 scale to
+  cut the gap and once in its own ink. Bottom-up, so the stack reads correctly.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="MacShelf logo">
+  <rect width="1024" height="1024" fill="#0D1117"/>
+
+  <!-- shelf -->
+  <rect x="160" y="772" width="704" height="76" fill="#2AA39C"/>
+
+  <!-- third sheet -->
+  <path d="M512 459 L843 619 L512 779 L181 619 Z" fill="#2AA39C"/>
+
+  <!-- gap, then the second sheet -->
+  <path d="M512 298 L889 480 L512 662 L135 480 Z" fill="#0D1117"/>
+  <path d="M512 320 L843 480 L512 640 L181 480 Z" fill="#2AA39C"/>
+
+  <!-- gap, then the top sheet -->
+  <path d="M512 159 L889 341 L512 523 L135 341 Z" fill="#0D1117"/>
+  <path d="M512 181 L843 341 L512 501 L181 341 Z" fill="#F2FBFA"/>
 </svg>

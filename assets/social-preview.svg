@@ -11,26 +11,16 @@
 
   <rect width="1280" height="640" fill="url(#pbg)"/>
 
+  <!-- mark: three sheets on a shelf, the top one in the light tint -->
   <g transform="translate(88, 92) scale(0.109)">
-  <defs>
-    <linearGradient id="bg" x1="128" y1="96" x2="896" y2="928" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#5FD3C9"/><stop offset="0.55" stop-color="#2AA39C"/><stop offset="1" stop-color="#137A79"/>
-    </linearGradient>
-    <linearGradient id="sheet" x1="300" y1="300" x2="660" y2="800" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2F1EF"/>
-    </linearGradient>
-  </defs>
-  <rect x="64" y="64" width="896" height="896" rx="208" fill="url(#bg)"/>
-  <rect x="352" y="228" width="400" height="492" rx="58" fill="#FFFFFF" opacity="0.28"/>
-  <rect x="308" y="266" width="400" height="492" rx="58" fill="#FFFFFF" opacity="0.5"/>
-  <rect x="264" y="304" width="400" height="492" rx="58" fill="url(#sheet)"/>
-  <rect x="324" y="492" width="280" height="34" rx="17" fill="#9FD9D4"/>
-  <rect x="324" y="566" width="212" height="34" rx="17" fill="#BFE6E2"/>
-  <rect x="324" y="640" width="248" height="34" rx="17" fill="#D6EFEC"/>
-  <path d="M372 286h26c11 0 20-9 21-19a45 45 0 0 1 90 0c1 10 10 19 21 19h26c25 0 45 20 45 45v16c0 25-20 45-45 45H372c-25 0-45-20-45-45v-16c0-25 20-45 45-45Z" fill="#0F5F60"/>
-  <circle cx="464" cy="270" r="25" fill="#0F5F60"/>
-  <circle cx="464" cy="270" r="10" fill="#7FE3D8"/>
-</g>
+    <rect width="1024" height="1024" rx="238" fill="#0D1117"/>
+    <rect x="160" y="772" width="704" height="76" fill="#2AA39C"/>
+    <path d="M512 459 L843 619 L512 779 L181 619 Z" fill="#2AA39C"/>
+    <path d="M512 298 L889 480 L512 662 L135 480 Z" fill="#0D1117"/>
+    <path d="M512 320 L843 480 L512 640 L181 480 Z" fill="#2AA39C"/>
+    <path d="M512 159 L889 341 L512 523 L135 341 Z" fill="#0D1117"/>
+    <path d="M512 181 L843 341 L512 501 L181 341 Z" fill="#F2FBFA"/>
+  </g>
 
   <text x="88" y="300" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"
         font-size="82" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">MacShelf</text>

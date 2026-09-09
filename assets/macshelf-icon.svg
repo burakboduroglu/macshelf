@@ -1,0 +1,21 @@
+<!--
+  macOS app icon, the source for MacShelf.icns. Same mark as
+  assets/macshelf-logo.svg, but on the macOS icon grid rather than edge to edge:
+  an 824x824 rounded square centred in a 1024 canvas, which is the margin and
+  corner radius Apple's own icons use. Rebuild the .icns with:
+    bash scripts/make-icns.sh
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="MacShelf icon">
+  <g transform="translate(100 100) scale(0.8047)">
+    <clipPath id="tile"><rect width="1024" height="1024" rx="230"/></clipPath>
+    <g clip-path="url(#tile)">
+      <rect width="1024" height="1024" fill="#0D1117"/>
+      <rect x="160" y="772" width="704" height="76" fill="#2AA39C"/>
+      <path d="M512 459 L843 619 L512 779 L181 619 Z" fill="#2AA39C"/>
+      <path d="M512 298 L889 480 L512 662 L135 480 Z" fill="#0D1117"/>
+      <path d="M512 320 L843 480 L512 640 L181 480 Z" fill="#2AA39C"/>
+      <path d="M512 159 L889 341 L512 523 L135 341 Z" fill="#0D1117"/>
+      <path d="M512 181 L843 341 L512 501 L181 341 Z" fill="#F2FBFA"/>
+    </g>
+  </g>
+</svg>
