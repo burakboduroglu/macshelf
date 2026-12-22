@@ -6,20 +6,18 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [0.3.0](https://github.com/burakboduroglu/macshelf/compare/v0.2.0...v0.3.0) (2026-12-22)
 
-
 ### Features
 
 * **brand:** redraw the mark as part of the shared icon family ([a2390b6](https://github.com/burakboduroglu/macshelf/commit/a2390b63f666272b9f622e326c1d51efcab2c6c1))
-
-## [Unreleased]
 
 ### Added
 
 - Continuous integration: every push and pull request builds the app bundle,
   lints `Info.plist`, verifies the signature and checks that the version in the
   bundle matches the one in the source.
-- A release workflow. Pushing a version tag packages the DMG, publishes the
-  release with these notes, and prints the two lines the Homebrew cask needs.
+- A release workflow. Merging the release-please pull request tags the release,
+  then the workflow packages the DMG, attaches it to the release, and prints the
+  two lines the Homebrew cask needs.
 - Community health files: a contributing guide, a code of conduct, a security
   policy, issue forms and a pull request template.
 - A social preview card, and README screenshots of the popover and the copy
@@ -72,6 +70,5 @@ follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - First release: a menu bar popover holding recent clipboard text and images,
   searchable, navigable from the keyboard, shipped as a styled DMG.
 
-[Unreleased]: https://github.com/burakboduroglu/macshelf/compare/v0.2.0...HEAD
 [0.2.0]: https://github.com/burakboduroglu/macshelf/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/burakboduroglu/macshelf/releases/tag/v0.1.0
