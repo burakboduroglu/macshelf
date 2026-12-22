@@ -8,7 +8,7 @@ enum UpdateService {
     private static let releasesPage = URL(string: "https://github.com/\(repository)/releases/latest")!
     /// Used only when the bundle carries no CFBundleShortVersionString, which
     /// happens for `swift run` builds. Keep in step with Info.plist on release.
-    private static let fallbackVersion = "0.2.0"
+    private static let fallbackVersion = "0.2.0" // x-release-please-version
 
     static func checkForUpdates() async {
         do {
