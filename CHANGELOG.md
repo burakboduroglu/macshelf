@@ -4,6 +4,13 @@ All notable changes to MacShelf are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0](https://github.com/burakboduroglu/macshelf/compare/v0.2.0...v0.3.0) (2026-12-22)
+
+
+### Features
+
+* **brand:** redraw the mark as part of the shared icon family ([a2390b6](https://github.com/burakboduroglu/macshelf/commit/a2390b63f666272b9f622e326c1d51efcab2c6c1))
+
 ## [Unreleased]
 
 ### Added
