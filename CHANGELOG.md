@@ -4,6 +4,36 @@ All notable changes to MacShelf are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project
 follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0](https://github.com/burakboduroglu/macshelf/compare/v0.2.0...v0.3.0) (2026-12-22)
+
+### Features
+
+* **brand:** redraw the mark as part of the shared icon family ([a2390b6](https://github.com/burakboduroglu/macshelf/commit/a2390b63f666272b9f622e326c1d51efcab2c6c1))
+
+### Added
+
+- Continuous integration: every push and pull request builds the app bundle,
+  lints `Info.plist`, verifies the signature and checks that the version in the
+  bundle matches the one in the source.
+- A release workflow. Merging the release-please pull request tags the release,
+  then the workflow packages the DMG, attaches it to the release, and prints the
+  two lines the Homebrew cask needs.
+- Community health files: a contributing guide, a code of conduct, a security
+  policy, issue forms and a pull request template.
+- A social preview card, and README screenshots of the popover and the copy
+  confirmation.
+
+### Changed
+
+- `scripts/package-dmg.sh` runs the Finder styling pass under a watchdog and
+  falls back to the default window layout rather than hanging, so it can
+  package a DMG unattended.
+
+### Fixed
+
+- The install steps describe what Gatekeeper actually does on first launch,
+  including the re-sign fallback that macOS 26 needs.
+
 ## [0.2.0] - 2026-09-02
 
 ### Fixed
